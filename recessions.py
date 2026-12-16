@@ -1,8 +1,4 @@
-"""Measure how conditioning on repayment changes a recession comparison.
-
-Run with Python 3.10+ and matplotlib. Inputs are nested sample averages
-from the archived fiscal-rule simulations. No network or solver required.
-"""
+"""Compare consumption paths with and without episodes of sovereign default."""
 import csv
 import math
 from pathlib import Path
@@ -15,7 +11,7 @@ QUARTERS = range(-8, 17)
 
 
 def load(path):
-    """Index the two samples and verify the event window and denominators."""
+    """Check that each sample covers quarters -8 to 16 with a fixed episode count."""
     data = {}
     sizes = {}
     with path.open(newline="", encoding="utf-8") as stream:
@@ -35,7 +31,7 @@ def load(path):
 
 
 def complement(n, mean, k, subset_mean):
-    """Recover the mean for the n-k episodes omitted by the repayment filter."""
+    """Back out the mean for the n-k episodes with a default."""
     if not 0 < k < n:
         raise ValueError("The subset and its complement must both be nonempty")
     return (n * mean - k * subset_mean) / (n - k)
@@ -59,7 +55,7 @@ def summarize(data):
 
 
 def plot(data, path):
-    """Use identical scales so both groups and all four rules can be compared."""
+    """Plot both samples on the same scale for each rule."""
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
@@ -89,8 +85,8 @@ def plot(data, path):
     fig.legend(*axes.flat[0].get_legend_handles_labels(), loc="upper left",
                bbox_to_anchor=(.055, .883), frameon=False, ncol=2)
     fig.text(.5, .102, "Quarters from the income trough", ha="center", size=11)
-    fig.text(.063, .038, "Source: Jae Hoon Lee, archived JMP simulations. "
-             "Eligible episodes differ across rules.", size=9, color="#405669")
+    fig.text(.063, .038, "Source: Jae Hoon Lee, Figure 5 simulations. "
+             "The sample of recessions varies by rule.", size=9, color="#405669")
     fig.savefig(path, dpi=160)
     plt.close(fig)
 
