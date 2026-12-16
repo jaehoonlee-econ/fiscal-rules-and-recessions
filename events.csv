@@ -1,0 +1,201 @@
+economy,sample,t,n_events,c_pct_Y
+no rule,all events,-8,1125,80.8759073043924
+no rule,all events,-7,1125,80.3234226551476
+no rule,all events,-6,1125,80.0624018840451
+no rule,all events,-5,1125,79.7612791365822
+no rule,all events,-4,1125,79.1032209699092
+no rule,all events,-3,1125,78.6832313410186
+no rule,all events,-2,1125,78.2727437850947
+no rule,all events,-1,1125,78.8847396924332
+no rule,all events,0,1125,78.596212055917
+no rule,all events,1,1125,79.103986615531
+no rule,all events,2,1125,79.4433155264814
+no rule,all events,3,1125,79.9372305005851
+no rule,all events,4,1125,80.4835800065353
+no rule,all events,5,1125,80.4719974173223
+no rule,all events,6,1125,80.6162676300218
+no rule,all events,7,1125,80.8833396742727
+no rule,all events,8,1125,80.8930839849387
+no rule,all events,9,1125,81.119141748957
+no rule,all events,10,1125,81.0997027734455
+no rule,all events,11,1125,81.1575789337059
+no rule,all events,12,1125,81.212192255648
+no rule,all events,13,1125,81.335019028126
+no rule,all events,14,1125,81.2305018102858
+no rule,all events,15,1125,81.3167733779625
+no rule,all events,16,1125,81.2767064294222
+no rule,repayment through t = +16,-8,687,80.7941970275438
+no rule,repayment through t = +16,-7,687,80.098623627119
+no rule,repayment through t = +16,-6,687,79.8730153057404
+no rule,repayment through t = +16,-5,687,79.647166269311
+no rule,repayment through t = +16,-4,687,79.1379999942643
+no rule,repayment through t = +16,-3,687,78.3839712051339
+no rule,repayment through t = +16,-2,687,77.8919702179494
+no rule,repayment through t = +16,-1,687,77.8893151030192
+no rule,repayment through t = +16,0,687,77.6570407796406
+no rule,repayment through t = +16,1,687,78.8165556108397
+no rule,repayment through t = +16,2,687,79.2543813434782
+no rule,repayment through t = +16,3,687,79.9614769036328
+no rule,repayment through t = +16,4,687,80.4341482848394
+no rule,repayment through t = +16,5,687,80.1272060124137
+no rule,repayment through t = +16,6,687,80.3835414623243
+no rule,repayment through t = +16,7,687,80.6399636214837
+no rule,repayment through t = +16,8,687,80.638906356284
+no rule,repayment through t = +16,9,687,80.9898105331873
+no rule,repayment through t = +16,10,687,80.5474312058172
+no rule,repayment through t = +16,11,687,80.6580529721045
+no rule,repayment through t = +16,12,687,80.8525459048558
+no rule,repayment through t = +16,13,687,81.2487343568062
+no rule,repayment through t = +16,14,687,80.7020661210167
+no rule,repayment through t = +16,15,687,81.0312147311355
+no rule,repayment through t = +16,16,687,80.8260981804391
+debt brake,all events,-8,1594,80.8622345103099
+debt brake,all events,-7,1594,80.6744997878545
+debt brake,all events,-6,1594,80.919525835357
+debt brake,all events,-5,1594,80.9548509882244
+debt brake,all events,-4,1594,80.6837734338444
+debt brake,all events,-3,1594,80.629495506686
+debt brake,all events,-2,1594,80.1884590456995
+debt brake,all events,-1,1594,80.3455046286626
+debt brake,all events,0,1594,79.8620780425474
+debt brake,all events,1,1594,80.0217242705842
+debt brake,all events,2,1594,80.1717832336412
+debt brake,all events,3,1594,80.2191071022538
+debt brake,all events,4,1594,80.2683564804296
+debt brake,all events,5,1594,80.1794077315148
+debt brake,all events,6,1594,80.1970188854831
+debt brake,all events,7,1594,80.3049804998653
+debt brake,all events,8,1594,80.1867160748288
+debt brake,all events,9,1594,80.3974933668232
+debt brake,all events,10,1594,80.4108287310709
+debt brake,all events,11,1594,80.4631963181495
+debt brake,all events,12,1594,80.3855442118378
+debt brake,all events,13,1594,80.6268994751683
+debt brake,all events,14,1594,80.3995557491316
+debt brake,all events,15,1594,80.483763306592
+debt brake,all events,16,1594,80.5362235471311
+debt brake,repayment through t = +16,-8,1583,80.8545935276845
+debt brake,repayment through t = +16,-7,1583,80.6621455224886
+debt brake,repayment through t = +16,-6,1583,80.9138720799853
+debt brake,repayment through t = +16,-5,1583,80.9347629953211
+debt brake,repayment through t = +16,-4,1583,80.6949188621231
+debt brake,repayment through t = +16,-3,1583,80.6243803709582
+debt brake,repayment through t = +16,-2,1583,80.1916806500112
+debt brake,repayment through t = +16,-1,1583,80.3567438603172
+debt brake,repayment through t = +16,0,1583,79.8565266500753
+debt brake,repayment through t = +16,1,1583,80.0423056736587
+debt brake,repayment through t = +16,2,1583,80.1798820379524
+debt brake,repayment through t = +16,3,1583,80.2175737091373
+debt brake,repayment through t = +16,4,1583,80.2591240223766
+debt brake,repayment through t = +16,5,1583,80.1778396656412
+debt brake,repayment through t = +16,6,1583,80.1879999087237
+debt brake,repayment through t = +16,7,1583,80.314451790475
+debt brake,repayment through t = +16,8,1583,80.1842124490568
+debt brake,repayment through t = +16,9,1583,80.3976064073972
+debt brake,repayment through t = +16,10,1583,80.4077842807091
+debt brake,repayment through t = +16,11,1583,80.4669847577819
+debt brake,repayment through t = +16,12,1583,80.378790488126
+debt brake,repayment through t = +16,13,1583,80.63150293582
+debt brake,repayment through t = +16,14,1583,80.395481952079
+debt brake,repayment through t = +16,15,1583,80.4903240552514
+debt brake,repayment through t = +16,16,1583,80.5192718348617
+credit-spread brake,all events,-8,1447,80.8557392261511
+credit-spread brake,all events,-7,1447,80.0426166529727
+credit-spread brake,all events,-6,1447,79.3275578123218
+credit-spread brake,all events,-5,1447,78.6385856409966
+credit-spread brake,all events,-4,1447,77.7413079934269
+credit-spread brake,all events,-3,1447,77.1030117188669
+credit-spread brake,all events,-2,1447,76.4296138036991
+credit-spread brake,all events,-1,1447,76.1614561996473
+credit-spread brake,all events,0,1447,75.9792014022289
+credit-spread brake,all events,1,1447,78.148208782646
+credit-spread brake,all events,2,1447,79.6489422151198
+credit-spread brake,all events,3,1447,80.5251212189181
+credit-spread brake,all events,4,1447,80.8818816001426
+credit-spread brake,all events,5,1447,81.1178801938014
+credit-spread brake,all events,6,1447,81.1764822267818
+credit-spread brake,all events,7,1447,81.4131212545589
+credit-spread brake,all events,8,1447,81.1942174530166
+credit-spread brake,all events,9,1447,81.4475623158781
+credit-spread brake,all events,10,1447,81.3897190382773
+credit-spread brake,all events,11,1447,81.5497976254829
+credit-spread brake,all events,12,1447,81.3509067748165
+credit-spread brake,all events,13,1447,81.2941244434294
+credit-spread brake,all events,14,1447,81.3190636230708
+credit-spread brake,all events,15,1447,81.401202545325
+credit-spread brake,all events,16,1447,81.3279815410994
+credit-spread brake,repayment through t = +16,-8,1267,80.8888690105622
+credit-spread brake,repayment through t = +16,-7,1267,80.0037766348446
+credit-spread brake,repayment through t = +16,-6,1267,79.2122359857464
+credit-spread brake,repayment through t = +16,-5,1267,78.5338792591683
+credit-spread brake,repayment through t = +16,-4,1267,77.655990373494
+credit-spread brake,repayment through t = +16,-3,1267,76.9736708941969
+credit-spread brake,repayment through t = +16,-2,1267,76.3378040092181
+credit-spread brake,repayment through t = +16,-1,1267,76.0657681318132
+credit-spread brake,repayment through t = +16,0,1267,75.5297814388286
+credit-spread brake,repayment through t = +16,1,1267,77.9947813424026
+credit-spread brake,repayment through t = +16,2,1267,79.6208348459188
+credit-spread brake,repayment through t = +16,3,1267,80.5797044968446
+credit-spread brake,repayment through t = +16,4,1267,80.922693923841
+credit-spread brake,repayment through t = +16,5,1267,81.1513760744499
+credit-spread brake,repayment through t = +16,6,1267,81.1596609234598
+credit-spread brake,repayment through t = +16,7,1267,81.3666141844849
+credit-spread brake,repayment through t = +16,8,1267,81.0662792199967
+credit-spread brake,repayment through t = +16,9,1267,81.3263195975077
+credit-spread brake,repayment through t = +16,10,1267,81.1831212746979
+credit-spread brake,repayment through t = +16,11,1267,81.3830884902806
+credit-spread brake,repayment through t = +16,12,1267,81.1039872003884
+credit-spread brake,repayment through t = +16,13,1267,81.1207121625443
+credit-spread brake,repayment through t = +16,14,1267,81.0212196697725
+credit-spread brake,repayment through t = +16,15,1267,81.1457683678433
+credit-spread brake,repayment through t = +16,16,1267,81.0764403792777
+market-spread brake,all events,-8,1393,80.9628862278292
+market-spread brake,all events,-7,1393,80.1263514358434
+market-spread brake,all events,-6,1393,79.3949647646173
+market-spread brake,all events,-5,1393,78.7574059954202
+market-spread brake,all events,-4,1393,77.8413808746154
+market-spread brake,all events,-3,1393,77.2000991910376
+market-spread brake,all events,-2,1393,76.5249572243758
+market-spread brake,all events,-1,1393,76.2024651477239
+market-spread brake,all events,0,1393,76.0695015646349
+market-spread brake,all events,1,1393,78.303317730137
+market-spread brake,all events,2,1393,79.6013978629064
+market-spread brake,all events,3,1393,80.5311893439168
+market-spread brake,all events,4,1393,80.9939400761966
+market-spread brake,all events,5,1393,81.1032832295977
+market-spread brake,all events,6,1393,81.1124559198632
+market-spread brake,all events,7,1393,81.350308845239
+market-spread brake,all events,8,1393,81.2726197345651
+market-spread brake,all events,9,1393,81.4288445877458
+market-spread brake,all events,10,1393,81.4009794424171
+market-spread brake,all events,11,1393,81.5903305490021
+market-spread brake,all events,12,1393,81.382347461689
+market-spread brake,all events,13,1393,81.4046646990984
+market-spread brake,all events,14,1393,81.3645212460984
+market-spread brake,all events,15,1393,81.4308445236089
+market-spread brake,all events,16,1393,81.3128873657234
+market-spread brake,repayment through t = +16,-8,1174,80.8940052851179
+market-spread brake,repayment through t = +16,-7,1174,80.1504769594556
+market-spread brake,repayment through t = +16,-6,1174,79.2876671116065
+market-spread brake,repayment through t = +16,-5,1174,78.6852443824127
+market-spread brake,repayment through t = +16,-4,1174,77.7967787605973
+market-spread brake,repayment through t = +16,-3,1174,77.0941052719569
+market-spread brake,repayment through t = +16,-2,1174,76.4048774311971
+market-spread brake,repayment through t = +16,-1,1174,76.1433219220474
+market-spread brake,repayment through t = +16,0,1174,75.5048293206161
+market-spread brake,repayment through t = +16,1,1174,78.1325804127978
+market-spread brake,repayment through t = +16,2,1174,79.5810279035115
+market-spread brake,repayment through t = +16,3,1174,80.602071785609
+market-spread brake,repayment through t = +16,4,1174,81.0041011106563
+market-spread brake,repayment through t = +16,5,1174,81.0942497668
+market-spread brake,repayment through t = +16,6,1174,81.037576497285
+market-spread brake,repayment through t = +16,7,1174,81.2353580977117
+market-spread brake,repayment through t = +16,8,1174,81.0706931428657
+market-spread brake,repayment through t = +16,9,1174,81.2742978597982
+market-spread brake,repayment through t = +16,10,1174,81.1131004640433
+market-spread brake,repayment through t = +16,11,1174,81.2869366703235
+market-spread brake,repayment through t = +16,12,1174,81.1048317319192
+market-spread brake,repayment through t = +16,13,1174,81.2638890315117
+market-spread brake,repayment through t = +16,14,1174,81.0584182606506
+market-spread brake,repayment through t = +16,15,1174,81.1070406431128
+market-spread brake,repayment through t = +16,16,1174,80.9388414390426
